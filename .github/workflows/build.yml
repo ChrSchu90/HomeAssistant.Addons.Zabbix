@@ -24,6 +24,7 @@ jobs:
         addon: 
           - zabbix60-agent2
           - zabbix70-agent2
+          - zabbix80-agent2
         target:
           - arch: amd64
             os: ubuntu-24.04

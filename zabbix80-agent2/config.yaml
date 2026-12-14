@@ -1,0 +1,29 @@
+name: "zabbix-agent2 8.0 LTS"
+version: "1.0.0"
+slug: "zabbix80-agent2"
+description: "Zabbix Agent 2 8.0 LTS"
+url: "https://github.com/ChrSchu90/HomeAssistant.Addons.Zabbix/tree/main/zabbix80-agent2"
+arch:
+  - amd64
+  - aarch64
+startup: system
+boot: auto
+full_access: true
+host_ipc: true
+host_pid: true
+host_network: true
+docker_api: true
+ports:
+  10050/tcp: 10050
+options:
+  server: "127.0.0.1"
+  serveractive: ""
+  hostname: "HomeAssistant"
+  loglevel: 3
+schema:
+  server: str
+  serveractive: str?
+  hostname: str
+  tlspskidentity: str?
+  tlspsksecret: password?
+  loglevel: int(0,5)
