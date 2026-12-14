@@ -26,7 +26,7 @@ RUN apt-get -y update && apt-get -y install wget && \
     rm -f zabbix_repo.deb && \
     apt-get -y update && \
     apt-get -y install zabbix-agent2 && \
-    apt-get -y install zabbix-agent2-plugin-* && \
+    apt-get -y install zabbix-agent2-plugin-postgresql zabbix-agent2-plugin-mongodb && \
     dpkg-query -W -f='${Version}\n' zabbix-agent2 | grep -Eq '^([0-9]+:)?8\.0\.[0-9]+(-[0-9][0-9A-Za-z.+]*)?$' && \
     apt-get -y purge wget && \
     apt-get -y autoremove && \
